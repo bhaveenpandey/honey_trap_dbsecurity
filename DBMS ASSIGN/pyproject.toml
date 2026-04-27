@@ -1,0 +1,12 @@
+[project]
+name = "dbms-assign"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "oracledb>=3.4.2",
+    "pandas>=2.3.3",
+    "scikit-learn>=1.7.2",
+    "streamlit>=1.56.0",
+]
